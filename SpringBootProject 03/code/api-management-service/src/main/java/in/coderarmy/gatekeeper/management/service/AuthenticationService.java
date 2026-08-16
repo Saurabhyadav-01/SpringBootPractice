@@ -1,11 +1,11 @@
-package in.coderarmy.gatekeeper.management.service;
+package in.saurabhyadav.gatekeeper.management.service;
 
-import in.coderarmy.gatekeeper.management.dto.requestDto.LoginRequest;
-import in.coderarmy.gatekeeper.management.dto.responseDto.LoginResponse;
-import in.coderarmy.gatekeeper.management.entity.ManagementUser;
-import in.coderarmy.gatekeeper.management.entity.OrganizationStatus;
-import in.coderarmy.gatekeeper.management.exception.ApiException;
-import in.coderarmy.gatekeeper.management.repository.ManagementUserRepository;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.LoginRequest;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.LoginResponse;
+import in.saurabhyadav.gatekeeper.management.entity.ManagementUser;
+import in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus;
+import in.saurabhyadav.gatekeeper.management.exception.ApiException;
+import in.saurabhyadav.gatekeeper.management.repository.ManagementUserRepository;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;

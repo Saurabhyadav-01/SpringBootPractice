@@ -1,8 +1,8 @@
-package in.coderarmy.gatekeeper.gateway.client;
+package in.saurabhyadav.gatekeeper.gateway.client;
 
-import in.coderarmy.gatekeeper.gateway.dto.GatewayRoute;
-import in.coderarmy.gatekeeper.gateway.dto.LoginRequest;
-import in.coderarmy.gatekeeper.gateway.dto.LoginResponse;
+import in.saurabhyadav.gatekeeper.gateway.dto.GatewayRoute;
+import in.saurabhyadav.gatekeeper.gateway.dto.LoginRequest;
+import in.saurabhyadav.gatekeeper.gateway.dto.LoginResponse;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.http.HttpStatus;

@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.event;
+package in.saurabhyadav.gatekeeper.management.event;
 
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;

@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.entity;
+package in.saurabhyadav.gatekeeper.management.entity;
 
 public enum OrganizationStatus {
     PENDING,

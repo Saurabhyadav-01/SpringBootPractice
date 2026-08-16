@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.management.dto.responseDto;
+package in.saurabhyadav.gatekeeper.management.dto.responseDto;
 
-import in.coderarmy.gatekeeper.management.entity.Organization;
-import in.coderarmy.gatekeeper.management.entity.OrganizationStatus;
+import in.saurabhyadav.gatekeeper.management.entity.Organization;
+import in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 

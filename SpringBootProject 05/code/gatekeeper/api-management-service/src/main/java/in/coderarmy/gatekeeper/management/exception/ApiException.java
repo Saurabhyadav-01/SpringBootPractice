@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.exception;
+package in.saurabhyadav.gatekeeper.management.exception;
 
 import org.springframework.http.HttpStatus;
 

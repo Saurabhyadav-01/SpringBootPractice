@@ -1,11 +1,11 @@
-package in.coderarmy.gatekeeper.management.controller;
+package in.saurabhyadav.gatekeeper.management.controller;
 
-import in.coderarmy.gatekeeper.management.dto.requestDto.OrganizationRequest;
-import in.coderarmy.gatekeeper.management.dto.requestDto.OrganizationStatusRequest;
-import in.coderarmy.gatekeeper.management.dto.requestDto.TenantAdminRequest;
-import in.coderarmy.gatekeeper.management.dto.responseDto.OrganizationResponse;
-import in.coderarmy.gatekeeper.management.dto.responseDto.TenantAdminResponse;
-import in.coderarmy.gatekeeper.management.service.OrganizationService;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.OrganizationRequest;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.OrganizationStatusRequest;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.TenantAdminRequest;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.OrganizationResponse;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.TenantAdminResponse;
+import in.saurabhyadav.gatekeeper.management.service.OrganizationService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.repository;
+package in.saurabhyadav.gatekeeper.management.repository;
 
-import in.coderarmy.gatekeeper.management.entity.ManagementUser;
+import in.saurabhyadav.gatekeeper.management.entity.ManagementUser;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

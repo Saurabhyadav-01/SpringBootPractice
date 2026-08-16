@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.management.controller;
+package in.saurabhyadav.gatekeeper.management.controller;
 
-import in.coderarmy.gatekeeper.management.dto.responseDto.HealthResponse;
-import in.coderarmy.gatekeeper.management.service.HealthService;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.HealthResponse;
+import in.saurabhyadav.gatekeeper.management.service.HealthService;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

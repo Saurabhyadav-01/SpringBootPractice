@@ -1,11 +1,11 @@
-package in.coderarmy.gatekeeper.management.controller;
+package in.saurabhyadav.gatekeeper.management.controller;
 
-import in.coderarmy.gatekeeper.management.dto.requestDto.RouteRequest;
-import in.coderarmy.gatekeeper.management.dto.requestDto.RouteStatusRequest;
-import in.coderarmy.gatekeeper.management.dto.responseDto.AuditRecordResponse;
-import in.coderarmy.gatekeeper.management.dto.responseDto.RouteResponse;
-import in.coderarmy.gatekeeper.management.dto.responseDto.RouteVersionResponse;
-import in.coderarmy.gatekeeper.management.service.RouteService;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.RouteRequest;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.RouteStatusRequest;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.AuditRecordResponse;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.RouteResponse;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.RouteVersionResponse;
+import in.saurabhyadav.gatekeeper.management.service.RouteService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

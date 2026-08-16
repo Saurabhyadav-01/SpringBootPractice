@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.gateway.service;
+package in.saurabhyadav.gatekeeper.gateway.service;
 
-import in.coderarmy.gatekeeper.gateway.model.CompiledRoute;
-import in.coderarmy.gatekeeper.gateway.dto.GatewayRoute;
+import in.saurabhyadav.gatekeeper.gateway.model.CompiledRoute;
+import in.saurabhyadav.gatekeeper.gateway.dto.GatewayRoute;
 import org.springframework.http.server.PathContainer;
 import org.springframework.stereotype.Service;
 import org.springframework.web.util.pattern.PathPattern;

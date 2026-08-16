@@ -1,9 +1,9 @@
-package in.coderarmy.gatekeeper.management.service;
+package in.saurabhyadav.gatekeeper.management.service;
 
-import in.coderarmy.gatekeeper.management.entity.Organization;
-import in.coderarmy.gatekeeper.management.entity.OrganizationStatus;
-import in.coderarmy.gatekeeper.management.exception.ApiException;
-import in.coderarmy.gatekeeper.management.repository.OrganizationRepository;
+import in.saurabhyadav.gatekeeper.management.entity.Organization;
+import in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus;
+import in.saurabhyadav.gatekeeper.management.exception.ApiException;
+import in.saurabhyadav.gatekeeper.management.repository.OrganizationRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;

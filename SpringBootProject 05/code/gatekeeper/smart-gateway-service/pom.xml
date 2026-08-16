@@ -8,7 +8,7 @@
 		<version>4.1.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>in.coderarmy.gatekeeper</groupId>
+	<groupId>in.saurabhyadav.gatekeeper</groupId>
 	<artifactId>smart-gateway-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>

@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.gateway.model;
+package in.saurabhyadav.gatekeeper.gateway.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

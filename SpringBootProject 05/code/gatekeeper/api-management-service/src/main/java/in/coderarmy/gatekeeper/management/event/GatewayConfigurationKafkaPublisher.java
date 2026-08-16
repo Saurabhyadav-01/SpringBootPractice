@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.event;
+package in.saurabhyadav.gatekeeper.management.event;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

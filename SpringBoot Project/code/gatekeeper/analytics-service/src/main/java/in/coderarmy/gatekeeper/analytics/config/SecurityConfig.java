@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.analytics.config;
+package in.saurabhyadav.gatekeeper.analytics.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

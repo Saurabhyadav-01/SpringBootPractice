@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management;
+package in.saurabhyadav.gatekeeper.management;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

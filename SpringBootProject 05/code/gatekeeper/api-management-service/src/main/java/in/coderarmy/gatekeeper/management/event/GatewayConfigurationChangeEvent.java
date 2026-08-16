@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.event;
+package in.saurabhyadav.gatekeeper.management.event;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

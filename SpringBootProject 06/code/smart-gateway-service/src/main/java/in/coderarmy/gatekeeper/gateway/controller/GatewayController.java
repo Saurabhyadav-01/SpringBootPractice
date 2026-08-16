@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.gateway.controller;
+package in.saurabhyadav.gatekeeper.gateway.controller;
 
-import in.coderarmy.gatekeeper.gateway.service.GatewayService;
+import in.saurabhyadav.gatekeeper.gateway.service.GatewayService;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RequestMapping;

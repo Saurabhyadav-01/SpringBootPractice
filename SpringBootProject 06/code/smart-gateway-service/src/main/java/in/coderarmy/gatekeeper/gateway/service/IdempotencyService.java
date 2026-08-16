@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.gateway.service;
+package in.saurabhyadav.gatekeeper.gateway.service;
 
 import org.springframework.stereotype.Service;
 

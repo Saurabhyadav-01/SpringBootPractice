@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.dto.requestDto;
+package in.saurabhyadav.gatekeeper.management.dto.requestDto;
 
-import in.coderarmy.gatekeeper.management.entity.OrganizationStatus;
+import in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus;
 import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;

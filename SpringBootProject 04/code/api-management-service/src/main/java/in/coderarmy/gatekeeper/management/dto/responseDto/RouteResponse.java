@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.management.dto.responseDto;
+package in.saurabhyadav.gatekeeper.management.dto.responseDto;
 
-import in.coderarmy.gatekeeper.management.entity.ApiRoute;
-import in.coderarmy.gatekeeper.management.entity.RouteHeaderRule;
+import in.saurabhyadav.gatekeeper.management.entity.ApiRoute;
+import in.saurabhyadav.gatekeeper.management.entity.RouteHeaderRule;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 

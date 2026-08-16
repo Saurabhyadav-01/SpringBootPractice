@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.analytics;
+package in.saurabhyadav.gatekeeper.analytics;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

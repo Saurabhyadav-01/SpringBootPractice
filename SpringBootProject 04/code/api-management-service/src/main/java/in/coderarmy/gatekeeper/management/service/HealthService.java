@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.service;
+package in.saurabhyadav.gatekeeper.management.service;
 
-import in.coderarmy.gatekeeper.management.dto.responseDto.HealthResponse;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.HealthResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;

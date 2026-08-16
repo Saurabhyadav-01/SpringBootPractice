@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.dto.responseDto;
+package in.saurabhyadav.gatekeeper.management.dto.responseDto;
 
-import in.coderarmy.gatekeeper.management.entity.ManagementUser;
+import in.saurabhyadav.gatekeeper.management.entity.ManagementUser;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 

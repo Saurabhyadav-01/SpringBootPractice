@@ -1,8 +1,8 @@
-package in.coderarmy.gatekeeper.gateway.service;
+package in.saurabhyadav.gatekeeper.gateway.service;
 
-import in.coderarmy.gatekeeper.gateway.dto.GatewayRoute;
-import in.coderarmy.gatekeeper.gateway.exception.GatewayPolicyException;
-import in.coderarmy.gatekeeper.gateway.model.RateLimitResult;
+import in.saurabhyadav.gatekeeper.gateway.dto.GatewayRoute;
+import in.saurabhyadav.gatekeeper.gateway.exception.GatewayPolicyException;
+import in.saurabhyadav.gatekeeper.gateway.model.RateLimitResult;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.data.redis.core.script.DefaultRedisScript;
 import org.springframework.http.HttpStatus;

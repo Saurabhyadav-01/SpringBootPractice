@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.management.repository;
+package in.saurabhyadav.gatekeeper.management.repository;
 
-import in.coderarmy.gatekeeper.management.entity.Organization;
-import in.coderarmy.gatekeeper.management.entity.OrganizationStatus;
+import in.saurabhyadav.gatekeeper.management.entity.Organization;
+import in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

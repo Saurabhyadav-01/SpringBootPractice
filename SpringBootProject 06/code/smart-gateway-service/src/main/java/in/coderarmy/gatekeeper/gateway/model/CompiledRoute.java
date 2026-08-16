@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.gateway.model;
+package in.saurabhyadav.gatekeeper.gateway.model;
 
-import in.coderarmy.gatekeeper.gateway.dto.GatewayRoute;
+import in.saurabhyadav.gatekeeper.gateway.dto.GatewayRoute;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import org.springframework.web.util.pattern.PathPattern;

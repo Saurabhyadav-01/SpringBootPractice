@@ -1,8 +1,8 @@
-package in.coderarmy.gatekeeper.management.controller;
+package in.saurabhyadav.gatekeeper.management.controller;
 
-import in.coderarmy.gatekeeper.management.dto.requestDto.LoginRequest;
-import in.coderarmy.gatekeeper.management.dto.responseDto.LoginResponse;
-import in.coderarmy.gatekeeper.management.service.AuthenticationService;
+import in.saurabhyadav.gatekeeper.management.dto.requestDto.LoginRequest;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.LoginResponse;
+import in.saurabhyadav.gatekeeper.management.service.AuthenticationService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;

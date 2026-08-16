@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.dto.responseDto;
+package in.saurabhyadav.gatekeeper.management.dto.responseDto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -1,7 +1,7 @@
-package in.coderarmy.gatekeeper.management.controller;
+package in.saurabhyadav.gatekeeper.management.controller;
 
-import in.coderarmy.gatekeeper.management.dto.responseDto.RouteResponse;
-import in.coderarmy.gatekeeper.management.service.RouteService;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.RouteResponse;
+import in.saurabhyadav.gatekeeper.management.service.RouteService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

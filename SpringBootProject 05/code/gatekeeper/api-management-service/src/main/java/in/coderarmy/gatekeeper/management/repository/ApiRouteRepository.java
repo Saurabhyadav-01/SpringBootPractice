@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.repository;
+package in.saurabhyadav.gatekeeper.management.repository;
 
-import in.coderarmy.gatekeeper.management.entity.ApiRoute;
+import in.saurabhyadav.gatekeeper.management.entity.ApiRoute;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
@@ -10,7 +10,7 @@ public interface ApiRouteRepository extends JpaRepository<ApiRoute, Long> {
 
     List<ApiRoute> findAllByOrganizationId(Long organizationId);
 
-    List<ApiRoute> findAllByActiveTrueAndOrganizationStatus(in.coderarmy.gatekeeper.management.entity.OrganizationStatus status);
+    List<ApiRoute> findAllByActiveTrueAndOrganizationStatus(in.saurabhyadav.gatekeeper.management.entity.OrganizationStatus status);
 
     Optional<ApiRoute> findByIdAndOrganizationId(Long id, Long organizationId);
 

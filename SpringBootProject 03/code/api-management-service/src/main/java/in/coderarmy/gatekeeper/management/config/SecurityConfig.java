@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.config;
+package in.saurabhyadav.gatekeeper.management.config;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

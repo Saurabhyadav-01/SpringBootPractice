@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.gateway.event;
+package in.saurabhyadav.gatekeeper.gateway.event;
 
-import in.coderarmy.gatekeeper.gateway.service.GatewayConfigurationLoader;
+import in.saurabhyadav.gatekeeper.gateway.service.GatewayConfigurationLoader;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Component;
 

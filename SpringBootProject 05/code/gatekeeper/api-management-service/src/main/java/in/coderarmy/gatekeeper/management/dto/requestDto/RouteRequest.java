@@ -1,4 +1,4 @@
-package in.coderarmy.gatekeeper.management.dto.requestDto;
+package in.saurabhyadav.gatekeeper.management.dto.requestDto;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Min;

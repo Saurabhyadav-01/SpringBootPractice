@@ -1,6 +1,6 @@
-package in.coderarmy.gatekeeper.management.exception;
+package in.saurabhyadav.gatekeeper.management.exception;
 
-import in.coderarmy.gatekeeper.management.dto.responseDto.ErrorResponse;
+import in.saurabhyadav.gatekeeper.management.dto.responseDto.ErrorResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
